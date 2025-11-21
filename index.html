@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG 探索與戰鬥模擬器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>🗡️ 簡易 RPG 模擬器</h1>
+        
+        <div id="status-panel">
+            <h2>角色狀態</h2>
+            <p id="player-status">點擊「計算狀態」載入...</p>
+        </div>
+
+        <div id="actions-container">
+            <div class="action-section">
+                <h2>🛒 商店區 (雜貨店)</h2>
+                <button id="buy-button">購買銅製匕首 (50元)</button>
+                <button id="sell-button">出售物品 (獲得金錢)</button>
+            </div>
+
+            <div class="action-section">
+                <h2>📜 公會區 (F 級)</h2>
+                <h3>1. NPC 櫃檯</h3>
+                <button id="main-mission-info">詢問主線任務</button>
+                <button id="complete-main-mission">✅ 完成主線任務</button>
+                
+                <h3 style="margin-top: 10px;">2. 布告欄</h3>
+                <button id="side-mission-info">查看支線任務</button>
+                <button id="complete-side-mission">✅ 完成支線任務</button>
+                
+                <h3 style="margin-top: 10px;">冒險者管理</h3>
+                <button id="promote-button">參加晉級考核</button>
+            </div>
+            
+            <div class="action-section">
+                <h2>🗺️ 探索與訓練</h2>
+                <h3>探索 (Forest Map)</h3>
+                <button id="find-chest-1">發現寶箱 #1 (顯眼)</button>
+                <button id="find-chest-3">發現寶箱 #3 (極隱蔽)</button>
+
+                <h3 style="margin-top: 10px;">💪 熟練度訓練</h3>
+                <button id="train-single-hand-100">訓練單手武器 (1級)</button>
+                <button id="train-single-hand-900">訓練單手武器 (9級)</button>
+            </div>
+
+            <div class="action-section">
+                <h2>⚔️ 戰鬥區 (殭屍系)</h2>
+                <button id="fight-zombie">挑戰 腐爛殭屍</button>
+                <button id="fight-skeleton">挑戰 骸骨戰士</button>
+            </div>
+        </div>
+
+        <div id="game-output">
+            <div>--- 遊戲啟動，請點擊按鈕進行互動 ---</div>
+        </div>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
